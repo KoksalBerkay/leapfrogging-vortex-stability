@@ -1,0 +1,9 @@
+'Leapfrog.chartIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.traceFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.tailDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.criticalU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.criticalV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leapfrog.criticalEndpoints' does not depend on any axioms
+'Leapfrog.cellWidths' does not depend on any axioms

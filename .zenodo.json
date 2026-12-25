@@ -1,0 +1,12 @@
+{
+  "title": "Global Linear Stability of Leapfrogging Vortex Pairs",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [{"name": "Denktaş, Köksal Berkay", "orcid": "0009-0008-9261-1007"}],
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "description": "I prove that the transverse linear stability of symmetric leapfrogging by four planar point vortices of equal absolute circulation changes only at the known ratio (3 − √5)/2. I use reversibility, validated interval Taylor integration and a positivity argument near the singular endpoint. The PDF contains the proof. The source archive includes the interval verifier and Lean checks of selected algebraic identities.",
+  "keywords": ["point vortices", "leapfrogging", "Floquet theory", "validated numerics", "interval arithmetic"]
+}

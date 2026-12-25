@@ -1,0 +1,136 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[textwidth=5.55in,textheight=8.55in,centering]{geometry}
+\usepackage{lmodern,amssymb,hyperref}
+\hypersetup{hidelinks,pdfauthor={Köksal Berkay Denktaş},pdftitle={Global Linear Stability of Leapfrogging Vortex Pairs}}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{2em}
+\title[Stability of leapfrogging vortex pairs]{Global Linear Stability of\\Leapfrogging Vortex Pairs}
+\author{K\"oksal Berkay Denkta\c{s}}
+\thanks{ORCID: \href{https://orcid.org/0009-0008-9261-1007}{0009-0008-9261-1007}.}
+\begin{document}
+\begin{abstract}
+For two symmetric pairs of planar point vortices, can transverse stability change more than once as the ratio of pair separations varies? Goodman and Behring found the exact crossing at \((3-\sqrt5)/2\) and the critical Jordan block. I prove that there is no other crossing on the entire leapfrogging interval. Reversibility reduces the trace test to signs of entries of a quarter-orbit matrix. I certify the required signs by interval Taylor integration and use positivity to handle the singular end of the family.
+\end{abstract}
+\maketitle
+\section{The stability question}
+At a collinear passage the two inner vortices form one pair and the two outer vortices form the other. Each pair has circulations \(+\Gamma,-\Gamma\), with \(\Gamma>0\), and the two positive vortices lie on the same side of the midpoint. The inner pair overtakes the outer pair and the pairs exchange roles. The motion repeats up to translation. Write \(\alpha\) for the inner separation divided by the outer separation at this passage. In the normalization of Goodman and Behring \cite{GB}, the energy parameter is
+\[
+ h=\frac{(1-\alpha)^2}{8\alpha},\qquad
+ 3-2\sqrt2<\alpha<1,\qquad 0<h<\tfrac12 .
+\]
+The map from \(\alpha\) to \(h\) is strictly decreasing.
+
+Acheson \cite{A} observed a change near \(0.382\) in simulations. Toph{\o}j and Aref \cite{TA} proposed the exact value, and Behring and Goodman \cite{BG} gave a semi-analytic calculation. Goodman and Behring \cite[Sec.~5]{GB} then computed the critical monodromy and analyzed the trace near \(h=1/8\). A local expansion alone leaves open the possibility of other intervals of instability. I bound the trace on both sides throughout the family.
+
+I use the reduced transverse equation of \cite[Eqs.~(9), (15)--(16)]{GB}. Its independent variable is the polar angle defined by
+\((Q_1,P_1)=\sqrt{2\rho}(\sin\theta,\cos\theta)\)
+on the symmetric orbit. Its two components are the variations of \(Q_2,P_2\). The coefficient repeats after \(\pi\), half a turn of the labelled orbit. Throughout, the period matrix means propagation from \(0\) to \(\pi\) in this angle.
+\begin{theorem}
+The transverse period matrix is elliptic for \(0<h<1/8\) and hyperbolic for \(1/8<h<1/2\). At \(h=1/8\) it has eigenvalue \(1\) with a nontrivial Jordan block. Equivalently, the unique boundary is at \(\alpha=(3-\sqrt5)/2\), with the elliptic region on the larger-\(\alpha\) side.
+\end{theorem}
+The theorem concerns linear transverse perturbations in the point-vortex model. It makes no assertion about nonlinear stability or Euler flows with distributed vorticity.
+
+\section{Reducing the trace to two products}
+I integrate over just one quarter of the labelled orbit. Reflection supplies the next quarter. The resulting two products measure the distances of the trace from its two critical values.
+For \(\theta\in[0,\pi/2]\), set \(c=\cos(2\theta)\), \(s=\sin(2\theta)\), \(r=2h+c\), \(G=\sqrt{1+4h^2+4hc}\). In the transverse system \(F'=LF\) of \cite[(16)]{GB},
+\[
+ L=\frac1G
+ \begin{pmatrix}
+ -s &(4h+1)U-(1+c)\\
+ (4h-1)V+(1-c)&s
+ \end{pmatrix}.
+\]
+Here \(V=1/U\) and
+\[
+ U=\begin{cases}
+ (1+c)/(G+r),&0\le\theta\le\pi/4,\\
+ (G-r)/(1-c),&\pi/4\le\theta\le\pi/2 .
+ \end{cases}
+\]
+The identity \(G^2-r^2=1-c^2\) makes the two formulas equivalent in the interior. The first has \(G+r>0\). In the second, \(G-r>0\) in the interior and at the right endpoint it equals \(2(1-2h)>0\) for \(h<1/2\). I use \(h=1/2\) only on a shorter arc.
+Let \(Q=F(\pi/2)=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\), \(F(0)=I\). Let \(R=\operatorname{diag}(1,-1)\). The coefficient has trace zero, so \(AD-BC=1\). Since \(L(\pi-\theta)=-RL(\theta)R\), the reflected solution \(RF(\pi-\theta)R\) starts at the identity at \(\theta=\pi\) and equals \(RQR\) at \(\pi/2\). Inverting that backward transfer gives
+\[
+ M=F(\pi)=RQ^{-1}RQ
+ =\begin{pmatrix}1+2BC&2BD\\2AC&1+2BC\end{pmatrix}.
+\]
+Thus
+\[
+ \operatorname{tr}M+2=4AD,\qquad
+ \operatorname{tr}M-2=4BC.
+\]
+As \(\det M=1\), positivity of \(AD\) and negativity of \(BC\) give a complex conjugate pair on the unit circle. Positive \(BC\) gives distinct positive reciprocal eigenvalues. If \(C=0\) and \(BD>0\), the upper shear is nonzero and powers of \(M\) grow linearly.
+
+\section{Two exact values}
+To determine the signs of the products, I first locate two zeros. Near \(h=0\) the entry \(A\) vanishes to second order, making a direct interval test ineffective. At \(h=1/8\) the sign change of \(C\) requires an exact zero. In the rest of this section derivatives of entries of \(Q\) are with respect to \(h\), while the differential equation uses \(\theta\).
+At \(h=0\), substitution gives
+\[
+ F_0(\theta)=\operatorname{Rot}(-\theta)
+ \begin{pmatrix}1&-2\theta\\0&1\end{pmatrix},\qquad A(0)=0,
+\]
+where positive rotations are counterclockwise. Write \(x=F_0(\theta)e_1=(\cos\theta,-\sin\theta)^T\).
+Since \(e_1^TF_0(\pi/2)=(0,1)\) and \(\det F_0=1\), the row \(e_1^TF_0(\pi/2)F_0(\theta)^{-1}\) sends \(y\) to \(\det(x,y)\). Differentiating the coefficient gives
+\[
+ K=\left.\partial_h L\right|_{h=0}=
+ \begin{pmatrix}2cs&2(1+c^2)\\2(1+c^2)&-2cs\end{pmatrix}.
+\]
+Since \(\det(x,Kx)=2(1+c^2)c+2cs^2=4c\), variation of constants gives
+\[
+ A'(0)=\int_0^{\pi/2}\det(x,Kx)\,d\theta
+ =\int_0^{\pi/2}4\cos(2\theta)\,d\theta=0.
+\]
+
+At \(h=1/8\), the known solution in \cite[(23)]{GB} gives \(C(1/8)=0\). One explicit verification puts \(w=\sqrt{17+8c}\) and uses the first column
+\[
+ u=\frac{w^2+6w-15}{40},\qquad v=-\frac{s(w+5)}{5(w+3)}.
+\]
+Here \(G=w/4,\ U=(w+3)/(w+5)\). Substituting \(w'=-8s/w,\ s'=(w^2-17)/4\) and \(64s^2=(25-w^2)(w^2-9)\) proves \(u'=L_{11}u+L_{12}v\) and \(v'=L_{21}u+L_{22}v\); the initial value is \((1,0)\), and the final one is \((3/10,0)\). For a check of the substitution, set \(P=(25-w^2)(w^2-9)\). Multiplying the first equation by \(10w(w+3)\) gives \(s\) times the identity
+\[
+ -4(w+3)^2=-(w^2+6w-15)(w+3)-12(w+3)+(w^2-9)(w+5).
+\]
+In the second equation multiplication by \(80w(w+3)^2\) gives
+\[
+\begin{aligned}
+ &-4w(w^2-17)(w+5)(w+3)-4P\\
+ &\quad=\big((25-w^2)(w+3)-4(w+5)\big)(w^2+6w-15)(w+3)\\
+ &\qquad{}-P(w+5)(w+3).
+\end{aligned}
+\]
+Neither step divides by \(s\), which vanishes at both endpoints.
+
+\section{Validated inequalities and the singular end}
+I split at \(h=1/4\), where the lower off-diagonal entry becomes manifestly nonnegative. The two rows below give strict lower bounds, each valid over its entire closed interval. The second uses \(A,B,C,D\) for the entries at the indicated earlier angle, before the singular corner. Section~\ref{sec:cert} gives the enclosure argument.
+\[
+\begin{array}{c|c|rrrr}
+ h & \text{angle}& A''/2&B&C'&D\\ \hline
+ [0,1/4]&\pi/2 &17.78&0.984&5.82&3.12\\
+\end{array}
+\]
+\[
+\begin{array}{c|c|rrrr}
+ h&\text{angle}&A&B&C&D\\ \hline
+ [1/4,1/2]&\arctan 2&0.56&0.096&0.59&1.62
+\end{array}
+\]
+\begin{proof}[Proof of Theorem 1]
+On the first interval Taylor's formula gives
+\(A(h)=\int_0^h(h-x)A''(x)\,dx>17.78h^2\) for \(h>0\).
+Thus \(AD>0\). Since \(C'>5.82\) and \(C(1/8)=0\), \(BC\) has the sign of \(h-1/8\). At equality \(2BD>0\), recovering the shear in \cite[Eq.~(24)]{GB}.
+For the second row, there is no need to evaluate the singular limit of the last portion uniformly. After \(\theta=\arctan 2\), \(c<0\); with \(h\ge1/4\) the lower off-diagonal entry is nonnegative. For the upper entry, using \(U=(1+c)/(G+r)\) in the interior, \(4h+1-r>0\) and
+\[
+ (4h+1-r)^2-G^2=c^2-2c+4h(1-2c)>0 .
+\]
+This gives \(4h+1>G+r\), so \((4h+1)U>1+c\) in the interior. The upper entry is therefore nonnegative by continuity at \(\pi/2\) for every \(h<1/2\). Fix such an \(h\). In each column multiply component \(i\) by \(\exp(-\int_{\arctan 2}^\theta L_{ii}(\xi)\,d\xi)\). The transformed system has zero diagonal and nonnegative off-diagonal entries. Starting from the strictly positive column at the cutoff, its integral series adds only nonnegative terms. Both columns therefore remain strictly positive, so \(BC>0\) at \(\pi/2\). This argument needs no uniform estimate as \(h\) approaches \(1/2\).
+\end{proof}
+\input{certificate-method.tex}
+\section*{Verification and use of AI tools}
+I used Lean to check polynomial identities and endpoint arithmetic. The interval integration runs separately in JavaScript. The Floquet argument and the justification of the enclosures are mathematical arguments in this paper.
+
+I used GPT-6.2 Astra Ultra (OpenAI) for proof and certificate development. I also used AI tools for exposition, literature checks, supplementary algebra and packaging.
+\begin{thebibliography}{9}
+\bibitem{A} D. J. Acheson, \emph{Instability of vortex leapfrogging}, Eur. J. Phys. 21 (2000), 269--273. \url{https://doi.org/10.1088/0143-0807/21/3/310}
+\bibitem{BG} B. M. Behring and R. H. Goodman, \emph{Stability of leapfrogging vortex pairs: A semi-analytic approach}, Phys. Rev. Fluids 4 (2019), 124703. \url{https://doi.org/10.1103/PhysRevFluids.4.124703}
+\bibitem{GB} R. H. Goodman and B. M. Behring, \emph{Transition to instability of the leapfrogging vortex quartet}, Mech. Res. Commun. 128 (2023), 104068. \url{https://doi.org/10.1016/j.mechrescom.2023.104068}
+\bibitem{TA} L. Toph{\o}j and H. Aref, \emph{Instability of vortex pair leapfrogging}, Phys. Fluids 25 (2013), 014107. \url{https://doi.org/10.1063/1.4774333}
+\end{thebibliography}
+\end{document}
